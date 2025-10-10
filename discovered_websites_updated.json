@@ -1,0 +1,226 @@
+[
+  {
+    "link": "https://thehackernews.com/",
+    "rss": false
+  },
+  {
+    "link": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+    "rss": false
+  },
+  {
+    "link": "https://www.dhs.gov/topics/cybersecurity",
+    "rss": false
+  },
+  {
+    "link": "https://www.cisa.gov/topics/cyber-threats-and-advisories",
+    "rss": false
+  },
+  {
+    "link": "https://www.fbi.gov/investigate/cyber",
+    "rss": false
+  },
+  {
+    "link": "https://www.cityofflint.com/internal-network-and-internet-outage-causes-disruptions-to-city-of-flint-online-services/",
+    "rss": false
+  },
+  {
+    "link": "https://www.gao.gov/blog/crowdstrike-chaos-highlights-key-cyber-vulnerabilities-software-updates",
+    "rss": false
+  },
+  {
+    "link": "https://www.cm-alliance.com/cybersecurity-blog/top-10-biggest-cyber-attacks-of-2024-25-other-attacks-to-know-about",
+    "rss": false
+  },
+  {
+    "link": "https://www.ic3.gov/",
+    "rss": false
+  },
+  {
+    "link": "https://nordlayer.com/blog/cybersecurity-statistics-of-2024/",
+    "rss": false
+  },
+  {
+    "link": "https://www.infosecurity-magazine.com/news-features/top-cyber-attacks-2024/",
+    "rss": false
+  },
+  {
+    "link": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/cyber-security-statistics/",
+    "rss": false
+  },
+  {
+    "link": "https://www.terranovasecurity.com/blog/cyber-security-statistics",
+    "rss": false
+  },
+  {
+    "link": "https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents",
+    "rss": false
+  },
+  {
+    "link": "https://www.ibm.com/reports/data-breach",
+    "rss": false
+  },
+  {
+    "link": "https://www.nu.edu/blog/cybersecurity-statistics/",
+    "rss": false
+  },
+  {
+    "link": "https://www.hipaajournal.com/2024-healthcare-data-breach-report/",
+    "rss": false
+  },
+  {
+    "link": "https://www.atg.wa.gov/news/news-releases/ag-report-data-breaches-reach-new-all-time-high-washington",
+    "rss": false
+  },
+  {
+    "link": "https://www.bluefin.com/bluefin-news/biggest-data-breaches-year-2024/",
+    "rss": false
+  },
+  {
+    "link": "https://www.ibm.com/reports/data-breach",
+    "rss": false
+  },
+  {
+    "link": "https://nordlayer.com/blog/data-breaches-in-2024/",
+    "rss": false
+  },
+  {
+    "link": "https://www.verizon.com/about/news/2024-data-breach-investigations-report-vulnerability-exploitation-boom",
+    "rss": false
+  },
+  {
+    "link": "https://thehackernews.com/2024/07/at-confirms-data-breach-affecting.html",
+    "rss": false
+  },
+  {
+    "link": "https://www.globalts.com/blog/the-five-largest-data-breaches-of-2024-so-far",
+    "rss": false
+  },
+  {
+    "link": "https://www.ftc.gov/news-events/news/press-releases/2024/10/ftc-takes-action-against-marriott-starwood-over-multiple-data-breaches",
+    "rss": false
+  },
+  {
+    "link": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2024-q3-2024/",
+    "rss": false
+  },
+  {
+    "link": "https://attack.mitre.org/groups",
+    "rss": false
+  },
+  {
+    "link": "https://www.security.com/blogs/threat-intelligence/cicada-apt10-china-ngo-government-attacks",
+    "rss": false
+  },
+  {
+    "link": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa21-321a",
+    "rss": false
+  },
+  {
+    "link": "https://socprime.com/blog/ioc-sigma-greenbug-apt-group-activities/",
+    "rss": false
+  },
+  {
+    "link": "https://www.optiv.com/insights/discover/blog/advanced-persistent-threat-apt-groups-boogeyman-or-well-funded-cybercriminal",
+    "rss": false
+  },
+  {
+    "link": "https://www.trendmicro.com/en_us/research/23/i/examining-the-activities-of-the-turla-group.html",
+    "rss": false
+  },
+  {
+    "link": "https://cloud.google.com/security/resources/insights/apt-groups",
+    "rss": false
+  },
+  {
+    "link": "https://www.reddit.com/r/cybersecurity/comments/1d5rjkb/how_does_hiring_in_apt_groups_work/",
+    "rss": false
+  },
+  {
+    "link": "https://www.infosecurity-magazine.com/news/state-backed-apt-group-activity/",
+    "rss": false
+  },
+  {
+    "link": "https://www.reddit.com/r/cybersecurity/comments/10bpr7b/what_are_your_goto_websites_to_read_cybersecurity/",
+    "rss": false
+  },
+  {
+    "link": "https://onlinedegrees.sandiego.edu/top-cyber-security-blogs-websites/",
+    "rss": false
+  },
+  {
+    "link": "https://www.cm-alliance.com/cybersecurity-blog",
+    "rss": false
+  },
+  {
+    "link": "https://www.sans.org/blog/",
+    "rss": false
+  },
+  {
+    "link": "https://www.isaca.org/resources/news-and-trends/isaca-now-blog/2023/six-of-the-best-cybersecurity-blogs",
+    "rss": false
+  },
+  {
+    "link": "https://levelblue.com/blogs",
+    "rss": false
+  },
+  {
+    "link": "https://www.keepersecurity.com/blog/2023/06/20/the-best-cybersecurity-blogs-and-sites/",
+    "rss": false
+  },
+  {
+    "link": "https://www.rasmussen.edu/degrees/technology/blog/top-cyber-security-blogs/",
+    "rss": false
+  },
+  {
+    "link": "https://cyberhoot.com/category/blog/",
+    "rss": false
+  },
+  {
+    "link": "https://cyberscope.netally.com/blog/types-of-cybersecurity-monitoring-tools",
+    "rss": false
+  },
+  {
+    "link": "https://www.datadoghq.com/",
+    "rss": false
+  },
+  {
+    "link": "https://netenrich.com/blog/7-cybersecurity-monitoring-tools-every-soc-analyst-should-master",
+    "rss": false
+  },
+  {
+    "link": "https://www.dragos.com/",
+    "rss": false
+  },
+  {
+    "link": "https://securityscorecard.com/",
+    "rss": false
+  },
+  {
+    "link": "https://www.axonius.com/",
+    "rss": false
+  },
+  {
+    "link": "https://www.sentinelone.com/cybersecurity-101/cloud-security/compliance-monitoring-software/",
+    "rss": false
+  },
+  {
+    "link": "https://www.oig.dot.gov/library-item/46429",
+    "rss": false
+  },
+  {
+    "link": "https://claroty.com/",
+    "rss": false
+  },
+  {
+    "link": "https://community.ipfire.org/t/threatfox-ips-rules/10806",
+    "rss": false
+  },
+  {
+    "link": "https://datasec-soft.com/en/detecting-malicious-file-hashes-with-wazuh-and-threatfox/",
+    "rss": false
+  },
+  {
+    "link": "https://techcommunity.microsoft.com/discussions/microsoftsentinel/kql-to-match-url-fw-logs-and-threatfox-url-feeds/4378748",
+    "rss": false
+  }
+]
